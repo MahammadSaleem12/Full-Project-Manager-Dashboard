@@ -1,0 +1,83 @@
+body {
+    margin: 0;
+    font-family: Segoe UI;
+    background: #0f172a;
+    color: white;
+}
+
+.topbar {
+    display: flex;
+    justify-content: space-between;
+    padding: 15px 20px;
+    background: #020617;
+}
+
+.layout {
+    display: flex;
+    height: calc(100vh - 60px);
+}
+
+/* Sidebar */
+.sidebar {
+    width: 220px;
+    background: #020617;
+    padding: 15px;
+    border-right: 1px solid #1e293b;
+}
+
+.sidebar li {
+    padding: 10px;
+    cursor: pointer;
+    border-radius: 6px;
+}
+
+.sidebar li:hover {
+    background: #1e293b;
+}
+
+/* Main */
+.main {
+    flex: 1;
+    padding: 20px;
+    overflow: auto;
+}
+
+/* Kanban */
+.kanban {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.column {
+    background: #020617;
+    padding: 15px;
+    border-radius: 12px;
+    min-height: 350px;
+}
+
+.tasks {
+    min-height: 250px;
+}
+
+.task {
+    background: #1e293b;
+    padding: 12px;
+    border-radius: 8px;
+    margin: 8px 0;
+    cursor: grab;
+}
+
+/* Analytics */
+.analytics {
+    margin-top: 30px;
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 20px;
+}
+
+.stats {
+    background: #020617;
+    padding: 15px;
+    border-radius: 12px;
+}

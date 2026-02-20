@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Project Manager Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body>
+
+    <header class="topbar">
+        <h2>Project Dashboard</h2>
+        <button onclick="addProject()">+ New Project</button>
+    </header>
+
+    <div class="layout">
+
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <h3>Projects</h3>
+            <ul id="projectList"></ul>
+        </aside>
+
+        <!-- Main -->
+        <main class="main">
+
+            <!-- Kanban -->
+            <section class="kanban">
+                <div class="column" data-status="todo">
+                    <h3>Todo</h3>
+                    <div class="tasks" id="todo"></div>
+                    <button onclick="addTask('todo')">+ Task</button>
+                </div>
+
+                <div class="column" data-status="progress">
+                    <h3>In Progress</h3>
+                    <div class="tasks" id="progress"></div>
+                    <button onclick="addTask('progress')">+ Task</button>
+                </div>
+
+                <div class="column" data-status="done">
+                    <h3>Done</h3>
+                    <div class="tasks" id="done"></div>
+                    <button onclick="addTask('done')">+ Task</button>
+                </div>
+            </section>
+
+            <!-- Analytics -->
+            <section class="analytics">
+                <canvas id="chart"></canvas>
+                <div class="stats">
+                    <p>Total Tasks: <span id="total"></span></p>
+                    <p>Completed: <span id="completed"></span></p>
+                    <p>Completion Rate: <span id="rate"></span>%</p>
+                </div>
+            </section>
+
+        </main>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+
+</html>
